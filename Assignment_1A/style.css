@@ -1,0 +1,12 @@
+body{
+    background-color: #f5f5f5;
+}
+
+.card{
+    border-radius: 12px;
+}
+
+.nav-link:hover{
+    background-color: gray;
+    border-radius: 5px;
+}
